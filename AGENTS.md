@@ -54,8 +54,11 @@ rm -f "$block"
    - If there is no `AGENTS.md`, create it with that text.
    - If `AGENTS.md` already has the markers, replace the text between them, including the marker lines.
    - If `AGENTS.md` exists without the markers, add the text at the top and keep everything else unchanged.
-4. Don't change anything outside the markers, except in step 5.
-5. If this is the first install (the markers were not there before), ask the user if they want existing docs converted to follow these rules.
+4. Review the rest of `AGENTS.md` for rules that say the same thing as a ground rule.
+   Remove those duplicates from outside the markers, so they only live in the ground rules.
+   If a rule conflicts with a ground rule, ask the user which one to keep.
+5. Don't change anything else outside the markers, except in step 6.
+6. If this is the first install (the markers were not there before), ask the user if they want existing docs converted to follow these rules.
    This includes the rest of `AGENTS.md` and other Markdown files in the repo, but never the text inside the markers.
    Only convert if they say yes, and only change formatting and language, not meaning.
 
